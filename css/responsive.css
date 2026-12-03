@@ -1,48 +1,65 @@
-@media (max-width:1199px){
-    /*header*/
-    .header_wrapper .navbar-expand-lg .navbar-nav{
-        align-items: center;
-    }
-    .header_wrapper .navbar-expand-lg .navbar-nav .nav-link{
-        padding: 0;
-        font-size: .875rem;
-    }
-    .main-btn{
-        font-size: .875rem;
-    }
+/* =============== Tablets & Small Laptops =============== */
+@media (max-width: 1199px) {
+    .hero-section .carousel-caption h1 { font-size: 3rem; }
+    .section-heading { font-size: 2.15rem; }
 }
-@media (max-width:991px){
-    /*custom css*/
-    section{
-        padding: 1.875rem 0;
+
+/* =============== Tablets =============== */
+@media (max-width: 991px) {
+    .section { padding: 3.5rem 0; }
+
+    .site-header .navbar-collapse {
+        background: var(--bg-white);
+        padding: 1rem;
+        border-radius: 10px;
+        margin-top: 0.75rem;
+        box-shadow: var(--shadow-sm);
     }
-    /*navbar*/
-    .header-scrolled{
-        height: auto;
-    }
-    .header_wrapper .menu-navbar-nav{
-        text-align: center;
-        padding-bottom: .9375rem;
-    }
-    .header_wrapper .nav-item .nav-link{
-        margin-top: .9375rem;
-    }
+    .site-header .nav-link { padding: 0.6rem 0 !important; }
+    .site-header .nav-link::after { display: none; }
+
+    .hero-section .carousel,
+    .hero-section .carousel-item { height: 75vh; }
+    .hero-section .carousel-caption h1 { font-size: 2.5rem; letter-spacing: 2px; }
+
+    .booking-widget { margin-top: -30px; }
+    .counter-value { font-size: 2.4rem; }
+
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    .gallery-grid img:nth-child(5),
+    .gallery-grid img:nth-child(6) { grid-column: span 2; }
+
+    .price-card.featured { transform: none; }
 }
-@media (max-width:767px){
-    /*custome css*/
-    h1{
-        font-size: 1.875rem;
-        line-height: 2.5rem;
+
+/* =============== Mobile =============== */
+@media (max-width: 767px) {
+    .section-heading { font-size: 1.85rem; }
+
+    .hero-section .carousel,
+    .hero-section .carousel-item { height: 85vh; min-height: 480px; }
+    .hero-section .carousel-caption h1 {
+        font-size: 1.8rem;
+        letter-spacing: 1px;
     }
-    h3{
-        font-size: 1.75rem;
-        line-height: 2.1875rem;
-    }
-    h5{
-        font-size: 1.25rem;
-    }
-    p{
-        font-size: .8125rem;
-        line-height: 1.5rem;
-    }
+    .hero-section .carousel-caption p { font-size: 0.95rem; }
+
+    .booking-form { padding: 1rem; }
+    .counter-value { font-size: 2rem; }
+    .counter-section p { font-size: 0.85rem; }
+
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .gallery-grid img,
+    .gallery-grid img:nth-child(5),
+    .gallery-grid img:nth-child(6) { height: 160px; }
+
+    .price-amount { font-size: 2rem; }
+    .team-card img { height: 240px; }
+}
+
+/* =============== Very Small Mobile =============== */
+@media (max-width: 420px) {
+    .hero-section .carousel-caption h1 { font-size: 1.5rem; }
+    .section-heading { font-size: 1.6rem; }
+    .counter-value { font-size: 1.6rem; }
 }
